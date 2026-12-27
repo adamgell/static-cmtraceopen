@@ -1,8 +1,11 @@
 import { classifyAsset } from "../src/lib/releases/classify";
-const observedRelease = JSON.parse(readFileSync(new URL("./fixtures/release-1.6.3-observed.json", import.meta.url), "utf8")) as { tag_name: string; name: string; published_at: string; html_url: string; assets: Array<{ id: number; name: string; size: number; content_type: string; browser_download_url: string }> };
 import AxeBuilder from "@axe-core/playwright";
 import { readFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
+
+const observedRelease = JSON.parse(
+  readFileSync(new URL("./fixtures/release-1.6.4-observed.json", import.meta.url), "utf8"),
+) as typeof import("./fixtures/release-1.6.4-observed.json");
 
 const releaseFixture = JSON.parse(
   readFileSync(new URL("./fixtures/release-assets.json", import.meta.url), "utf8"),
@@ -250,7 +253,7 @@ test("contradictory classified fields cannot turn latest.json into a user packag
   await expect(page.locator('a[href^="/asset/"]')).toHaveCount(0);
 });
 
- test("published 1.6.3 inventory renders packages and known technical files", async ({ page }) => {
+test("published 1.6.4 inventory renders packages and known technical files", async ({ page }) => {
   const normalized = {
     tag: observedRelease.tag_name, name: observedRelease.name,
     publishedAt: observedRelease.published_at, htmlUrl: observedRelease.html_url,
@@ -261,12 +264,17 @@ test("contradictory classified fields cannot turn latest.json into a user packag
   };
   await page.route("**/api/releases/stable", route => route.fulfill({ status: 200,
     contentType: "application/json", body: JSON.stringify(normalized) }));
-  await page.goto("/_download/?source=github-release");
+  await page.goto("/_download/?source=cmtraceopen-product");
   await expect(page.locator("[data-release-name]")).toHaveText(observedRelease.name);
   await expect(page.getByText("Full portable application", { exact: true })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Download x64", exact: true })).toHaveAttribute(
+    "href",
+    "/asset/892416269?source=cmtraceopen-product",
+  );
   await expect(page.getByRole("tab", { name: "All assets" })).toBeVisible();
   await page.getByRole("tab", { name: "All assets" }).click();
   const technical = page.locator("[data-technical-list]");
+  await expect(technical.getByText("CHANGELOG.md", { exact: true })).toBeVisible();
   for (const a of observedRelease.assets.filter(a => /^(appimage-abi-|macos-trust-|event-log-export-)/.test(a.name))) {
     await expect(technical.getByText(a.name, { exact: true })).toBeVisible();
   }

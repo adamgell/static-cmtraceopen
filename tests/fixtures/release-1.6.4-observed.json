@@ -1,0 +1,206 @@
+{
+  "tag_name": "v1.6.4",
+  "name": "CMTrace Open v1.6.4",
+  "published_at": "2026-12-16T21:08:42Z",
+  "html_url": "https://github.com/adamgell/cmtraceopen/releases/tag/v1.6.4",
+  "draft": false,
+  "prerelease": false,
+  "assets": [
+    {
+      "id": 892415380,
+      "name": "appimage-abi-1.6.4.json",
+      "size": 1916269,
+      "content_type": "application/json",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/appimage-abi-1.6.4.json"
+    },
+    {
+      "id": 891699260,
+      "name": "CHANGELOG.md",
+      "size": 134957,
+      "content_type": "text/markdown",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CHANGELOG.md"
+    },
+    {
+      "id": 892381273,
+      "name": "CMTrace-Open-Lite_1.6.4_arm64.exe",
+      "size": 18785032,
+      "content_type": "application/x-msdownload",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace-Open-Lite_1.6.4_arm64.exe"
+    },
+    {
+      "id": 892416274,
+      "name": "CMTrace-Open-Lite_1.6.4_x64.exe",
+      "size": 22387976,
+      "content_type": "application/x-msdownload",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace-Open-Lite_1.6.4_x64.exe"
+    },
+    {
+      "id": 892381279,
+      "name": "CMTrace-Open_1.6.4_arm64-setup.exe",
+      "size": 8989024,
+      "content_type": "application/x-msdownload",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace-Open_1.6.4_arm64-setup.exe"
+    },
+    {
+      "id": 892381269,
+      "name": "CMTrace-Open_1.6.4_arm64-setup.exe.sig",
+      "size": 428,
+      "content_type": "application/octet-stream",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace-Open_1.6.4_arm64-setup.exe.sig"
+    },
+    {
+      "id": 892381283,
+      "name": "CMTrace-Open_1.6.4_arm64.exe",
+      "size": 31657224,
+      "content_type": "application/x-msdownload",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace-Open_1.6.4_arm64.exe"
+    },
+    {
+      "id": 892381281,
+      "name": "CMTrace-Open_1.6.4_arm64.msi",
+      "size": 17018880,
+      "content_type": "application/octet-stream",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace-Open_1.6.4_arm64.msi"
+    },
+    {
+      "id": 892416271,
+      "name": "CMTrace-Open_1.6.4_x64-setup.exe",
+      "size": 10172128,
+      "content_type": "application/x-msdownload",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace-Open_1.6.4_x64-setup.exe"
+    },
+    {
+      "id": 892416273,
+      "name": "CMTrace-Open_1.6.4_x64-setup.exe.sig",
+      "size": 424,
+      "content_type": "application/octet-stream",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace-Open_1.6.4_x64-setup.exe.sig"
+    },
+    {
+      "id": 892416269,
+      "name": "CMTrace-Open_1.6.4_x64.exe",
+      "size": 38264576,
+      "content_type": "application/x-msdownload",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace-Open_1.6.4_x64.exe"
+    },
+    {
+      "id": 892416267,
+      "name": "CMTrace-Open_1.6.4_x64.msi",
+      "size": 18321408,
+      "content_type": "application/octet-stream",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace-Open_1.6.4_x64.msi"
+    },
+    {
+      "id": 892415320,
+      "name": "CMTrace.Open-1.6.4-1.x86_64.rpm",
+      "size": 15496301,
+      "content_type": "application/x-rpm",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace.Open-1.6.4-1.x86_64.rpm"
+    },
+    {
+      "id": 892415321,
+      "name": "CMTrace.Open-1.6.4-1.x86_64.rpm.sig",
+      "size": 440,
+      "content_type": "application/pgp-signature",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace.Open-1.6.4-1.x86_64.rpm.sig"
+    },
+    {
+      "id": 892365897,
+      "name": "CMTrace.Open_1.6.4_aarch64.app.tar.gz",
+      "size": 13692605,
+      "content_type": "application/x-gtar",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace.Open_1.6.4_aarch64.app.tar.gz"
+    },
+    {
+      "id": 892365893,
+      "name": "CMTrace.Open_1.6.4_aarch64.app.tar.gz.sig",
+      "size": 432,
+      "content_type": "application/pgp-signature",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace.Open_1.6.4_aarch64.app.tar.gz.sig"
+    },
+    {
+      "id": 892365895,
+      "name": "CMTrace.Open_1.6.4_aarch64.dmg",
+      "size": 14122338,
+      "content_type": "application/x-apple-diskimage",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace.Open_1.6.4_aarch64.dmg"
+    },
+    {
+      "id": 892415319,
+      "name": "CMTrace.Open_1.6.4_amd64.AppImage",
+      "size": 92600824,
+      "content_type": "application/vnd.appimage",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace.Open_1.6.4_amd64.AppImage"
+    },
+    {
+      "id": 892415322,
+      "name": "CMTrace.Open_1.6.4_amd64.AppImage.sig",
+      "size": 444,
+      "content_type": "application/pgp-signature",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace.Open_1.6.4_amd64.AppImage.sig"
+    },
+    {
+      "id": 892415317,
+      "name": "CMTrace.Open_1.6.4_amd64.deb",
+      "size": 15491004,
+      "content_type": "application/x-debian-package",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace.Open_1.6.4_amd64.deb"
+    },
+    {
+      "id": 892415376,
+      "name": "CMTrace.Open_1.6.4_amd64.deb.sig",
+      "size": 436,
+      "content_type": "application/pgp-signature",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/CMTrace.Open_1.6.4_amd64.deb.sig"
+    },
+    {
+      "id": 892467117,
+      "name": "event-log-export-1.6.4-aarch64-apple-darwin",
+      "size": 8048512,
+      "content_type": "application/octet-stream",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/event-log-export-1.6.4-aarch64-apple-darwin"
+    },
+    {
+      "id": 892457222,
+      "name": "event-log-export-1.6.4-x86_64-pc-windows-msvc.exe",
+      "size": 7682560,
+      "content_type": "application/x-msdownload",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/event-log-export-1.6.4-x86_64-pc-windows-msvc.exe"
+    },
+    {
+      "id": 892447895,
+      "name": "event-log-export-1.6.4-x86_64-unknown-linux-gnu",
+      "size": 12690008,
+      "content_type": "application/octet-stream",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/event-log-export-1.6.4-x86_64-unknown-linux-gnu"
+    },
+    {
+      "id": 892445621,
+      "name": "latest.json",
+      "size": 5174,
+      "content_type": "application/json",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/latest.json"
+    },
+    {
+      "id": 892365899,
+      "name": "macos-trust-1.6.4.json",
+      "size": 16128,
+      "content_type": "application/json",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/macos-trust-1.6.4.json"
+    },
+    {
+      "id": 892415634,
+      "name": "sbom-npm.cdx.json",
+      "size": 402086,
+      "content_type": "application/json",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/sbom-npm.cdx.json"
+    },
+    {
+      "id": 892415630,
+      "name": "sbom-rust.cdx.json",
+      "size": 593175,
+      "content_type": "application/json",
+      "browser_download_url": "https://github.com/adamgell/cmtraceopen/releases/download/v1.6.4/sbom-rust.cdx.json"
+    }
+  ]
+}

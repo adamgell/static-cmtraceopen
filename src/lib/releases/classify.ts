@@ -104,6 +104,16 @@ export function classifyAsset(name: string): AssetClassification {
     };
   }
 
+  if (name === "CHANGELOG.md") {
+    return {
+      platform: "cross-platform",
+      architecture: "unknown",
+      edition: "not-applicable",
+      packageType: "changelog",
+      deliveryRole: "supporting-file",
+    };
+  }
+
   if (/^latest\.json$/.test(name)) {
     return {
       platform: "cross-platform",
