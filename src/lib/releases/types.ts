@@ -15,6 +15,7 @@ export type PackageType =
   | "updater-archive"
   | "signature"
   | "sbom"
+  | "changelog"
   | "release-evidence"
   | "headless-exporter"
   | "unknown";
